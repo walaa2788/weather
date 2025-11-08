@@ -7,8 +7,23 @@ import { Observable } from 'rxjs';
 })
 export class SearchService {
 
-  constructor(private _HttpClient:HttpClient) { }
-  urlapi(namecity:string):Observable<any>{
-    return this._HttpClient.get(`http://api.weatherapi.com/v1/forecast.json?key=3677bed892474b30b7a122242220806&q=${namecity}&days=7`)
+  private readonly API_KEY = '3677bed892474b30b7a122242220806';
+  private readonly BASE_URL = 'http://api.weatherapi.com/v1/forecast.json';
+
+
+  constructor(private http: HttpClient) { }
+
+
+  getWeatherForecast(city: string, days: number = 7): Observable<any> {
+    return this.http.get(`${this.BASE_URL}`, {
+      params: {
+        key: this.API_KEY,
+        q: city,
+        days: days.toString()
+      }
+
+    });
   }
+
+
 }
