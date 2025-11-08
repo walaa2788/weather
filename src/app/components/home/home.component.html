@@ -1,0 +1,221 @@
+<section >
+    <div class="all">
+        <div class="container">
+        <div class="row  w-75 h-50 ">
+            <div class="col-lg-2 sec1 rounded-2 mb-3 col-md-4">
+                <form [formGroup]="search " class=" m-3">
+                    <button class="d-flex align-items-center bg-light border-0 rounded-5 ">
+                    <label for="search"></label>
+                    <i class="fas fa-search " aria-hidden="true"></i>
+                    <input type="search" class="form-control border-0 bg-transparent text-muted" formControlName="search" id="search" placeholder="Search city...." #cityinput (keyup.enter)="getapi(cityinput.value)">
+                    </button>
+                </form>
+                <i class="fa-solid fa-cloud-sun-rain icon1"></i>
+                <div class="m-3 d-flex justify-content-center fs-2" >30&deg;&nbsp;</div>
+                <div class="d-flex justify-content-between mb-0 pb-0 p">
+                    <p >Kuala Lumper</p>
+                    <p>Monday</p>
+                </div>
+                <div class="line m-auto "><hr class="p-0 m-0"></div>
+                <div class="mt-4 ms-3">
+                    <div class="con">
+                        <i class="fa-solid fa-cloud-rain pe-2"></i>
+                        <span>Light Rain</span>
+                    </div>
+                    <div class="con">
+                        <i class="fa-solid fa-temperature-full pe-2"></i>
+                        <span>Min Tempreature-25&deg;</span>
+                    </div>
+                    <div class="con">
+                        <i class="fa-solid fa-temperature-full pe-2"></i>
+                        <span>Max Tempreature-31&deg;</span>
+                    </div>
+            </div>
+            <div class="con2 d-flex mt-5 p-2 rounded align-items-center justify-content-center mb-2">
+                <div class="d-flex pe-2">
+                    <i class="fas fa-wind"></i>
+                    <span >
+                        <p class="p-0 m-0">85%</p>
+                        <p>humidity</p>
+                    </span>
+                </div>
+                <div class="d-flex">
+                    <i class="fas fa-wind"></i>
+                    <span >
+                        <p class="p-0 m-0">6km/h</p>
+                        <p>wind speed</p>
+                    </span>
+                </div>
+            </div>
+            </div>
+            <div class="col-lg-7 mb-3 col-md-8">
+                <section class="section rounded">
+                    <div class="d-flex ">
+                        <p class="px-3">today</p>
+                        <p>weak</p>
+                    </div>
+                    <div class="row g-2 ps-3">
+                        <div class="col-md colums mx-1 p-2 rounded ">
+                            <p class="m-0 p-0">Sun</p>
+                            <i class="fa-solid fa-sun"></i>
+                            <p>32&deg;</p>
+                        </div>
+                        <div class="col-md colums mx-1 p-2 rounded">
+                            <p class="m-0 p-0">Sun</p>
+                            <i class="fa-solid fa-sun"></i>
+                            <p>31&deg;</p>
+                        </div>
+                        <div class="col-md colums mx-1 p-2 rounded">
+                            <p class="m-0 p-0">Sun</p>
+                            <i class="fa-solid fa-cloud-rain"></i>
+                            <p>27&deg;</p>
+                        </div>
+                        <div class="col-md colums mx-1 p-2 rounded ">
+                            <p class="m-0 p-0">Sun</p>
+                            <i class="fa-solid fa-cloud-sun"></i>
+                            <p>30&deg;</p>
+                        </div>
+                        <div class="col-md colums mx-1 p-2 rounded">
+                            <p class="m-0 p-0">Sun</p>
+                            <i class="fa-solid fa-cloud-rain"></i>
+                            <p>25&deg;</p>
+                        </div>
+                        <div class="col-md colums mx-1 p-2 rounded">
+                            <p class="m-0 p-0">Sun</p>
+                            <i class="fa-solid fa-cloud-sun"></i>
+                            <p>30&deg;</p>
+                        </div>
+                        <div class="col-md colums mx-1 p-2 rounded">
+                            <p class="m-0 p-0">Sun</p>
+                            <i class="fa-solid fa-cloud-rain"></i>
+                            <p>27&deg;</p>
+                        </div>
+                    </div>
+                    <div class="my-4 px-3 fs-4">
+                        <p>Today's Overview</p>
+                    </div>
+                    <div class="g-2 ps-3  row content2 mb-3">
+                        <div class="col-md rounded mx-1 colums p-1">
+                            <p class="font">air Quality index</p>
+                            <p class="fs-3">53</p>
+                            <div class=" d-flex justify-content-between">
+                                <span class="good">Good</span>
+                                <i class="fa-solid fa-child"></i>
+                            </div>
+                        </div>
+                        <div class="col-md rounded mx-1 colums p-1">
+                            <p class="font">Uv index</p>
+                            <p class="fs-3">3</p>
+                            <div class=" d-flex justify-content-between">
+                                <span class="moderate">Moderate</span>
+                                <i class="fas fa-sun"></i>
+                            </div>
+                        </div>
+                        <div class="col-md rounded mx-1 colums p-1">
+                            <p class="font">Pressure(hpa)</p>
+                            <p class="fs-3">1006</p>
+                            <div class=" d-flex justify-content-between">
+                                <span class="normal">Normal</span>
+                                <i class="fa-solid fa-cloud-rain"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row ps-3 ">
+                        <div class="col-md-8">
+                            <div class="chart">
+                                chart
+                            </div>
+                        </div>
+                        <div class="col-md-4 colums rounded p-3 mb-2">
+                            <p class="m-0 p-0">sunrise & sunset</p>
+                            <div class="d-flex align-items-center">
+                                <i class="fa-solid fa-sun-plant-wilt mx-2"></i>
+                                <span class="mx-2">
+                                    <p class="m-0 p-0 font">sunrise</p>
+                                    <p class="m-0 p-0">7:06AM</p>
+                                </span>
+                            </div>
+                            <div class="d-flex align-items-center mt-2">
+                                <i class="fa-solid fa-sun-plant-wilt mx-2"></i>
+                                <span class="mx-2">
+                                    <p class="m-0 p-0 font">sunset</p>
+                                    <p class="m-0 p-0">7:03PM</p>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="col-8"></div>
+                    </div>
+                </section>
+            </div>
+            <div class="col-lg-3 mb-3">
+                <div class="d-flex">
+                    <div class="col-md-4 mx-2">
+                    <div class="icons">
+                        <i class="fa-solid fa-cloud-sun-rain my-2"></i>
+                        <p>LightRain(Day)</p>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-sun my-2"></i>
+                        <p>Windy(Day)</p>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-sun my-2"></i>
+                        <p>Clear(Day)</p>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-cloud my-2"></i>
+                        <p>LightRain(Day)</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mx-2">
+                    <div class="icons">
+                        <i class="fa-solid fa-cloud-sun my-2"></i>
+                        <p>LightRain(Day)</p>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-cloud-moon my-2"></i>
+                        <p>Windy(Day)</p>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-moon my-2"></i>
+                        <p>Clear(Day)</p>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-wind my-2"></i>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mx-2">
+                    <div class="icons">
+                        <i class="fa-solid fa-cloud-rain my-2"></i>
+                        <p>LightRain(Day)</p>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-cloud my-2"></i>
+                        <p>Thunderstorm</p>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-sun my-2"></i>
+                        <p>Cloudy</p>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-wind my-2"></i>
+                        <p>Windy speed</p>
+                    </div>
+                </div>
+                </div>
+                <div class="sourc my-2">
+                    <p class="m-1 p-0">image source:http://wwwvecteecy.com</p>
+                    <p class="m-1 p-0">icons source:http://fontawsome.com</p>
+                </div>
+                <p class="pp mt-4 p-0 m-1">this is the font that i will be using for header.</p>
+                <p class="sourcs m-1 p-0">this other my font</p>
+            </div>
+        </div>
+        
+    </div>
+    </div>
+
+</section>

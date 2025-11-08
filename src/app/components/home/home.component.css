@@ -1,0 +1,115 @@
+:host{
+    display: block;
+    background-color: rgba(0, 0, 0, 0.914);
+    min-height: 100vh;
+}
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    
+}
+.all{
+    padding-top: 7%;
+}
+.sec1, .section{
+    background-color: rgba(54, 53, 53, 0.463);
+    color: aliceblue;
+}
+
+.icon1{
+    color: aliceblue;
+    font-size: 90px;
+    display: block;
+    margin: auto;
+}
+.num{
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+
+}
+.temp{
+    font-size: 24px;
+}
+.temp .deg{
+    vertical-align: baseline;
+}
+.p{
+    font-size: 12px;
+    padding: 10px;
+}
+.line{
+    width: 90%;
+}
+.p p{
+    margin-bottom: 10px;
+    padding: 0;
+}
+.con{
+    font-size: 12px;
+}
+.con2{
+    background-color: rgb(22, 21, 21);
+
+}
+.con2 i{
+    font-size: 25px;
+}
+.con2 p{
+    font-size: 8px;
+}
+.row{
+    height: 60%;
+    width: 85%;
+    
+}
+.sec1 button{
+    height: 25px;
+    font-size: 10px;
+}
+.sec1 button input{
+    font-size: 10px;
+}
+p{
+    color: aliceblue;
+}
+i{
+    color: aliceblue;
+}
+.colums{
+    background-color: rgb(57, 55, 55);
+}
+.font{
+    font-size: 10px;
+}
+.good{
+    color: green;
+    font-size: 10px;
+}
+.moderate{
+    color: rgb(141, 141, 46);
+    font-size: 10px;
+}
+.normal{
+    font-size: 10px;
+}
+.content2 i{
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+.icons i{
+    font-size: 38px;
+}
+.icons p{
+    font-size: 12px;
+}
+.sourc{
+    font-size: 10px;
+}
+.sourcs{
+    font-size: 8px;
+}
+.pp{
+    font-size: 12px;
+}
