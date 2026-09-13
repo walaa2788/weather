@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Weather dashboard built with vanilla HTML, CSS, and JavaScript."
+    />
+    <title>Weather App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand" aria-label="Weather app brand">
+          <div class="brand-mark">
+            <i class="fa-solid fa-cloud-sun-rain"></i>
+          </div>
+          <div class="brand-text">
+            <p class="brand-label">Weather</p>
+            <p class="brand-subtitle">Live forecast</p>
+          </div>
+        </div>
+
+        <form id="searchForm" class="search-form" novalidate>
+          <label class="sr-only" for="cityInput">Search city</label>
+          <button type="submit" aria-label="Search weather">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+          <input
+            id="cityInput"
+            type="search"
+            name="city"
+            placeholder="Search city..."
+            aria-label="Search city"
+          />
+        </form>
+      </header>
+
+      <main class="weather-layout">
+        <aside class="panel current-panel">
+          <div class="panel-header">
+            <span class="pill" id="statusBadge">Live Weather</span>
+          </div>
+
+          <div class="current-main">
+            <div class="current-icon-wrap">
+              <img id="currentIcon" src="" alt="Current weather icon" />
+            </div>
+            <div class="current-temp-block">
+              <div class="temperature" id="temperature">--°C</div>
+              <div class="current-condition" id="currentCondition">Loading...</div>
+              <div class="current-feels" id="currentFeels">Feels like --°C</div>
+            </div>
+          </div>
+
+          <div class="location-block">
+            <div class="location-name" id="locationName">--</div>
+            <div class="location-meta" id="locationMeta">--</div>
+          </div>
+
+          <div class="stats-stack">
+            <div class="stat-row">
+              <span class="meta-label"><i class="fa-solid fa-cloud-rain"></i> Condition</span>
+              <span id="conditionText">--</span>
+            </div>
+            <div class="stat-row">
+              <span class="meta-label"><i class="fa-solid fa-temperature-low"></i> Min</span>
+              <span id="minTempValue">--</span>
+            </div>
+            <div class="stat-row">
+              <span class="meta-label"><i class="fa-solid fa-temperature-high"></i> Max</span>
+              <span id="maxTempValue">--</span>
+            </div>
+            <div class="stat-row">
+              <span class="meta-label"><i class="fa-solid fa-cloud-showers-heavy"></i> Rain</span>
+              <span id="rainValue">--</span>
+            </div>
+          </div>
+
+          <div class="mini-stats">
+            <div class="mini-card">
+              <div class="mini-icon">
+                <i class="fas fa-droplet"></i>
+              </div>
+              <div class="mini-value" id="humidityValue">--</div>
+              <div class="mini-label">Humidity</div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-icon">
+                <i class="fas fa-wind"></i>
+              </div>
+              <div class="mini-value" id="windValue">--</div>
+              <div class="mini-label">Wind</div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="panel content-panel">
+          <div class="section-top">
+            <div class="section-title">Today</div>
+            <div class="section-date" id="todayDate">--</div>
+          </div>
+
+          <div class="hourly-strip" id="hourlyForecast" aria-live="polite"></div>
+
+          <div class="overview-title">Today's Overview</div>
+
+          <div class="overview-grid">
+            <article class="overview-card">
+              <div class="overview-label">Air Quality Index</div>
+              <div class="overview-value" id="airQualityValue">--</div>
+              <div class="overview-footer">
+                <span id="airQualityText">--</span>
+                <i class="fa-solid fa-child-reaching"></i>
+              </div>
+            </article>
+
+            <article class="overview-card">
+              <div class="overview-label">UV Index</div>
+              <div class="overview-value" id="uvValue">--</div>
+              <div class="overview-footer">
+                <span>Moderate</span>
+                <i class="fa-solid fa-sun"></i>
+              </div>
+            </article>
+
+            <article class="overview-card">
+              <div class="overview-label">Pressure (hPa)</div>
+              <div class="overview-value" id="pressureValue">--</div>
+              <div class="overview-footer">
+                <span>Normal</span>
+                <i class="fa-solid fa-cloud-rain"></i>
+              </div>
+            </article>
+          </div>
+
+          <div class="insights-wrapper">
+            <div class="insight-card">
+              <div class="card-title">Sunrise &amp; Sunset</div>
+              <div class="day-part">
+                <div class="day-part-icon">
+                  <i class="fa-solid fa-sun"></i>
+                </div>
+                <div>
+                  <div class="day-part-label">Sunrise</div>
+                  <div class="day-part-time" id="sunriseValue">--</div>
+                </div>
+              </div>
+              <div class="day-part">
+                <div class="day-part-icon">
+                  <i class="fa-solid fa-moon"></i>
+                </div>
+                <div>
+                  <div class="day-part-label">Sunset</div>
+                  <div class="day-part-time" id="sunsetValue">--</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <aside class="panel forecast-panel">
+          <div class="section-top">
+            <div class="section-title">7-Day Forecast</div>
+          </div>
+
+          <div class="forecast-list" id="forecastList" aria-live="polite"></div>
+
+          <div class="sources">
+            <p>Weather data powered by WeatherAPI</p>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
